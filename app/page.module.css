@@ -1,0 +1,127 @@
+.insights {
+  padding: var(--space-96) 0;
+  background-color: var(--color-bg);
+}
+
+.insightsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-48);
+  gap: var(--space-24);
+}
+
+@media (max-width: 768px) {
+  .insightsHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.insightsTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-h2);
+  line-height: var(--text-h2-lh);
+  color: var(--color-text);
+  margin: 0;
+}
+
+.viewAll {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: opacity var(--duration-fast) var(--easing);
+}
+
+.viewAll:hover {
+  opacity: 0.8;
+}
+
+.insightsGrid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: var(--space-32);
+}
+
+@media (min-width: 768px) {
+  .insightsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .insightsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.insightCard {
+  padding: var(--space-32);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  transition: all var(--duration-normal) var(--easing);
+}
+
+.insightCard:hover {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.insightMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-12);
+  font-size: 0.8125rem;
+}
+
+.insightType {
+  color: var(--color-accent);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.insightDate {
+  color: var(--color-muted);
+}
+
+.insightTitle {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.insightSummary {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--color-muted);
+  margin: 0;
+  flex: 1;
+}
+
+.insightTags {
+  display: flex;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: var(--space-4) var(--space-12);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--color-muted);
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+}

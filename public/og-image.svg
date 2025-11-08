@@ -1,0 +1,10 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0B1020"/>
+
+  <!-- NP Text -->
+  <text x="600" y="315" font-family="Georgia, serif" font-size="180" font-weight="600" fill="#C6A86B" text-anchor="middle" dominant-baseline="middle">NP</text>
+
+  <!-- Tagline -->
+  <text x="600" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="400" fill="#A4ACB8" text-anchor="middle" dominant-baseline="middle">Private Equity</text>
+</svg>

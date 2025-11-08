@@ -1,0 +1,21 @@
+{
+  "name": "NP Equities",
+  "short_name": "NP Equities",
+  "description": "A private investment platform focused on operational excellence and disciplined capital deployment across select sectors.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1020",
+  "theme_color": "#0B1020",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

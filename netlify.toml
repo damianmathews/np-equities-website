@@ -1,0 +1,36 @@
+## Netlify Configuration - NP Equities
+## Next.js 15 with App Router
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NEXT_PUBLIC_SITE_URL = "https://npequities.com"
+  NODE_VERSION = "18"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+## Headers for security
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+
+## Redirects (www to non-www)
+[[redirects]]
+  from = "https://www.npequities.com/*"
+  to = "https://npequities.com/:splat"
+  status = 301
+  force = true
+
+## 404 handling (Next.js handles this internally)
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404

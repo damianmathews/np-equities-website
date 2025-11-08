@@ -1,0 +1,84 @@
+/**
+ * NP Equities Design Tokens
+ *
+ * Enterprise-grade color palette inspired by top-tier PE firms.
+ * Neutral, sophisticated, and compliance-minded.
+ */
+
+:root {
+  /* Color Palette */
+  --color-bg: #0B1020;          /* Oxford Navy - primary background */
+  --color-surface: #0F152A;     /* Elevated surfaces, cards */
+  --color-text: #E8ECEF;        /* Primary text */
+  --color-muted: #A4ACB8;       /* Secondary text, captions */
+  --color-accent: #C6A86B;      /* Gilt Gold - use sparingly */
+  --color-line: #252B41;        /* Borders, dividers */
+
+  /* Typography Scale */
+  --font-serif: 'Source Serif 4', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  --text-h1: 3rem;              /* 48px */
+  --text-h1-lh: 3.375rem;       /* 54px */
+  --text-h2: 2.25rem;           /* 36px */
+  --text-h2-lh: 2.625rem;       /* 42px */
+  --text-h3: 1.75rem;           /* 28px */
+  --text-h3-lh: 2.125rem;       /* 34px */
+  --text-body: 1.125rem;        /* 18px */
+  --text-body-lh: 1.75rem;      /* 28px */
+  --text-caption: 0.875rem;     /* 14px */
+  --text-caption-lh: 1.25rem;   /* 20px */
+
+  /* Spacing Scale */
+  --space-4: 0.25rem;
+  --space-8: 0.5rem;
+  --space-12: 0.75rem;
+  --space-16: 1rem;
+  --space-24: 1.5rem;
+  --space-32: 2rem;
+  --space-48: 3rem;
+  --space-64: 4rem;
+  --space-96: 6rem;
+  --space-128: 8rem;
+
+  /* Border Radius */
+  --radius-sm: 0.25rem;         /* 4px */
+  --radius-md: 0.5rem;          /* 8px */
+
+  /* Motion */
+  --duration-fast: 150ms;
+  --duration-normal: 200ms;
+  --easing: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Shadows (subtle, for depth) */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+
+  /* Layout */
+  --container-max: 1280px;
+  --container-padding: var(--space-32);
+  --grid-gap: var(--space-32);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  :root {
+    --text-h1: 2.25rem;         /* 36px on mobile */
+    --text-h1-lh: 2.625rem;
+    --text-h2: 1.875rem;        /* 30px on mobile */
+    --text-h2-lh: 2.25rem;
+    --text-h3: 1.5rem;          /* 24px on mobile */
+    --text-h3-lh: 1.875rem;
+    --container-padding: var(--space-16);
+    --grid-gap: var(--space-24);
+  }
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-normal: 0ms;
+  }
+}
